@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://sbdavidjlemmons-hub.github.io/honest-timeshare-resolutions-site/sitemap.xml
+Sitemap: https://honesttimeshareresolutions.com/sitemap.xml

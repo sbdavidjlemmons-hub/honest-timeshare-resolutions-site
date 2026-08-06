@@ -3,7 +3,7 @@ Honest Timeshare Resolutions — GENERATED OUTPUT. DO NOT EDIT THESE FILES.
 Everything here is emitted by scripts/build-htr-site.mjs in the honest-travel-group
 repo. Hand-edits are destroyed on the next rebuild. Edit the generator instead.
 
-Currently serving from: https://sbdavidjlemmons-hub.github.io/honest-timeshare-resolutions-site
+Currently serving from: https://honesttimeshareresolutions.com
 
 WHEN honesttimeshareresolutions.com IS REGISTERED, do all three:
   1. .env  ->  HTR_SITE_URL=https://honesttimeshareresolutions.com
