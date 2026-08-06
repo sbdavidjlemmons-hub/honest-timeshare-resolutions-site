@@ -1,10 +1,10 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Free Consultation — Honest Timeshare Resolutions</title>
 <meta name="description" content="Request a free, no-obligation consultation about your timeshare options. A conversation, not a commitment — and &#39;not a fit&#39; is an answer we give.">
-<link rel="canonical" href="https://honesttimeshareresolutions.com/consult.html">
-<meta property="og:title" content="Free Consultation — Honest Timeshare Resolutions"><meta property="og:description" content="Request a free, no-obligation consultation about your timeshare options. A conversation, not a commitment — and &#39;not a fit&#39; is an answer we give."><meta property="og:type" content="website"><meta property="og:url" content="https://honesttimeshareresolutions.com/consult.html">
+<link rel="canonical" href="https://sbdavidjlemmons-hub.github.io/honest-timeshare-resolutions-site/consult.html">
+<meta property="og:title" content="Free Consultation — Honest Timeshare Resolutions"><meta property="og:description" content="Request a free, no-obligation consultation about your timeshare options. A conversation, not a commitment — and &#39;not a fit&#39; is an answer we give."><meta property="og:type" content="website"><meta property="og:url" content="https://sbdavidjlemmons-hub.github.io/honest-timeshare-resolutions-site/consult.html">
 <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%2044%2044'%3E%3Ccircle%20cx%3D'22'%20cy%3D'22'%20r%3D'20'%20fill%3D'%25230a1622'%2F%3E%3Cpath%20d%3D'M14.5%2022.5%20l5%205%2010-11'%20fill%3D'none'%20stroke%3D'%2523b98f3e'%20stroke-width%3D'3'%20stroke-linecap%3D'round'%20stroke-linejoin%3D'round'%2F%3E%3C%2Fsvg%3E">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"Honest Timeshare Resolutions","url":"https://honesttimeshareresolutions.com","parentOrganization":{"@type":"Organization","name":"Elite Marketing Solutions LLC"},"address":{"@type":"PostalAddress","streetAddress":"421 N Alisos St","addressLocality":"Santa Barbara","addressRegion":"CA","postalCode":"93103","addressCountry":"US"},"telephone":"+1-855-418-6714"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"Honest Timeshare Resolutions","url":"https://sbdavidjlemmons-hub.github.io/honest-timeshare-resolutions-site","parentOrganization":{"@type":"Organization","name":"Elite Marketing Solutions LLC"},"address":{"@type":"PostalAddress","streetAddress":"421 N Alisos St","addressLocality":"Santa Barbara","addressRegion":"CA","postalCode":"93103","addressCountry":"US"},"telephone":"+1-855-418-6714"}</script>
 
 <style>
 :root{--ink:#0e1c2c;--navy:#14304a;--deep:#0a1622;--silver:#c6cfd8;--paper:#f5f6f8;--card:#ffffff;--gold:#b98f3e;--gold-soft:#e8d9b8;--sage:#2e5e4e;--muted:#5a6675;--line:rgba(14,28,44,.14);--err:#b3261e}
@@ -171,12 +171,15 @@ table.comm td.r{text-align:right;font-variant-numeric:tabular-nums}
 <div class="two"><label class="fld">Current standing<select name="paymentStatus"><option>Current on payments and fees</option><option>Behind on payments or fees</option><option>Received a collection notice</option><option>Not sure</option></select></label>
 <label class="fld">What changed?<select name="reason"><option>Rising fees or assessments</option><option>The ownership no longer fits my life</option><option>I could not use or book as expected</option><option>I believe the sales process was misleading</option><option>I inherited or share an unwanted ownership</option><option>I already paid another company and need clarity</option></select></label></div>
 <label class="chk"><input type="checkbox" name="consent"> Yes — you may also call or text me about this request. Msg &amp; data rates may apply, frequency varies; reply STOP to opt out, HELP for help. Consent is not a condition of any purchase or service.</label>
+
 <button class="btn" type="submit" style="width:100%">Request my free consultation</button>
 </form>
 <p class="fine">Submitting this form asks us to contact you about your own request — by email, and by phone or text only if you check the optional box above. Honest Timeshare Resolutions is not a law firm and does not provide legal advice. We do not guarantee any outcome, timeline, or refund; results depend on each owner's specific contract, resort, and circumstances. Free consultation, no obligation. Prefer to talk now? (855) 418-6714.</p>
 </section>
+
 <script>
 var WEBHOOK="https://services.leadconnectorhq.com/hooks/yXAOCx6d0NsookMNcPoY/webhook-trigger/ad826969-ec38-4125-b049-bdbe173da226";
+var TURNSTILE_ON=false;
 var PENDING_KEY='htr-pending-lead';
 function payload(f){var p=new URLSearchParams(location.search);var consent=f.consent.checked;
 return{program:'exit',bucket:'exit-inquiry',page:'consult',firstName:f.firstName.value,email:f.email.value,mobile:f.mobile.value,developer:f.developer.value,purchaseLocation:f.purchaseLocation.value,mortgageStatus:f.mortgageStatus.value,paymentStatus:f.paymentStatus.value,reason:f.reason.value,consent:consent,emailPermission:'form-submitted',smsPermission:consent?'form-consent':'none',callPermission:consent?'form-consent':'none',consentTimestamp:new Date().toISOString(),consentVersion:'htr-exit-v1',source:'htr-site',campaign:'htr-consult',sourceUrl:location.href,attribution:{utm_source:p.get('utm_source')||'',utm_medium:p.get('utm_medium')||'',utm_campaign:p.get('utm_campaign')||'',fbclid:p.get('fbclid')||'',gclid:p.get('gclid')||''}};}
@@ -187,8 +190,16 @@ function send(body,onOk,onFail){
   fetch(WEBHOOK,{method:'POST',mode:'no-cors',body:JSON.stringify(body)}).then(function(){localStorage.removeItem(PENDING_KEY);onOk();}).catch(onFail);
 }
 document.getElementById('f').addEventListener('submit',function(e){e.preventDefault();
-  var f=e.target,b=f.querySelector('button');b.disabled=true;b.textContent='Sending…';
+  var f=e.target,b=f.querySelector('button');
+  // Turnstile: block submit until the challenge has produced a token. Fail closed —
+  // a human sees a clear message, a bot gets nothing. Never silently drop the lead.
+  if(TURNSTILE_ON){
+    var tok=(f.querySelector('[name="cf-turnstile-response"]')||{}).value||'';
+    if(!tok){var w=document.getElementById('ts-warn');if(!w){w=document.createElement('p');w.id='ts-warn';w.style.cssText='color:#ffd9d6;font-size:12.5px;margin:0';w.textContent='Please complete the "I am human" check just above, then submit again.';f.insertBefore(w,b);}return;}
+  }
+  b.disabled=true;b.textContent='Sending…';
   var body=payload(f);
+  if(TURNSTILE_ON)body.turnstileToken=(f.querySelector('[name="cf-turnstile-response"]')||{}).value||'';
   try{localStorage.setItem(PENDING_KEY,JSON.stringify(body));}catch(_){}
   if(!WEBHOOK){document.body.innerHTML='<main style="display:grid;place-items:center;min-height:80vh;padding:24px;text-align:center;background:#f5f6f8"><div style="max-width:560px"><h1 class="serif" style="font-size:clamp(30px,5vw,46px);margin-bottom:14px">Demo mode.</h1><p style="color:#5a6675;line-height:1.7">The intake webhook is not configured in this build, so nothing was transmitted. Set HTR_GHL_WEBHOOK_URL in .env and rebuild.</p></div></main>';return;}
   send(body,ok,fail);
