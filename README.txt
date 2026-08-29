@@ -20,3 +20,9 @@ in clearly-labeled demo mode and transmits nothing — it never fakes success.
 
 Rebuild: node scripts/build-htr-site.mjs
 Preview: node scripts/serve-htr-site.mjs 4322
+
+DEPLOY NOTE (2026-08-29): The Aug 6 Pages deploy timed out because the custom
+domain (CNAME honesttimeshareresolutions.com) was unregistered at deploy time.
+The domain was registered later that day; this commit retriggers the deploy.
+DNS still needs the GitHub Pages A records (see GODADDY-DNS-PASTE-SHEET) and
+the Pages custom-domain setting verified before the site serves on the domain.
